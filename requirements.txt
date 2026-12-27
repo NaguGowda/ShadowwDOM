@@ -1,0 +1,33 @@
+# Core Test Runner & Playwright Integration
+pytest>=8.3.0
+playwright>=1.48.0
+pytest-playwright>=0.5.2
+pytest-base-url>=2.1.0
+
+# Parallel Execution & Retries (Essential for E-commerce Suites)
+pytest-xdist>=3.6.1
+pytest-rerunfailures>=14.0
+
+# Reporting (HTML & Allure)
+pytest-html>=4.1.1
+allure-pytest>=2.13.5
+
+# API Automation (Hybrid Framework: Auth, Cart, Order APIs)
+requests>=2.32.3
+
+# Data-Driven Testing (Excel, JSON/CSV, Dynamic Test Data)
+openpyxl>=3.1.5
+pandas>=2.2.3
+Faker>=30.0.0
+
+# Config, Environment Variables & Secrets
+python-dotenv>=1.0.1
+PyYAML>=6.0.2
+
+# Logging & Clean Assertions
+loguru>=0.7.2
+assertpy>=1.1
+
+allure-python-commons
+
+jsonschema
